@@ -1,0 +1,972 @@
+Using pip 25.3 from C:\Users\user\anaconda3\envs\mmcv\lib\site-packages\pip (python 3.10)
+Obtaining file:///H:/GitHub/mmcv
+  Installing build dependencies: started
+  Running command installing build dependencies
+  Using pip 25.3 from C:\Users\user\anaconda3\envs\mmcv\Lib\site-packages\pip (python 3.10)
+  Collecting setuptools>=40.8.0
+    Obtaining dependency information for setuptools>=40.8.0 from https://files.pythonhosted.org/packages/a3/dc/17031897dae0efacfea57dfd3a82fdd2a2aeb58e0ff71b77b87e44edc772/setuptools-80.9.0-py3-none-any.whl.metadata
+    Using cached setuptools-80.9.0-py3-none-any.whl.metadata (6.6 kB)
+  Using cached setuptools-80.9.0-py3-none-any.whl (1.2 MB)
+  Installing collected packages: setuptools
+  Successfully installed setuptools-80.9.0
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Running command Checking if build backend supports build_editable
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Running command Getting requirements to build editable
+  <string>:5: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  C:\Users\user\AppData\Local\Temp\pip-build-env-19uehuvx\overlay\Lib\site-packages\setuptools\dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+  !!
+
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+
+          License :: OSI Approved :: Apache Software License
+
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+
+  !!
+    self._finalize_license_expression()
+  Skip building ext ops due to the absence of torch.
+  running egg_info
+  creating mmcv.egg-info
+  writing mmcv.egg-info\PKG-INFO
+  writing dependency_links to mmcv.egg-info\dependency_links.txt
+  writing requirements to mmcv.egg-info\requires.txt
+  writing top-level names to mmcv.egg-info\top_level.txt
+  writing manifest file 'mmcv.egg-info\SOURCES.txt'
+  reading manifest file 'mmcv.egg-info\SOURCES.txt'
+  reading manifest template 'MANIFEST.in'
+  adding license file 'LICENSE'
+  adding license file 'LICENSES.md'
+  writing manifest file 'mmcv.egg-info\SOURCES.txt'
+  Getting requirements to build editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Running command Preparing editable metadata (pyproject.toml)
+  <string>:5: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  C:\Users\user\AppData\Local\Temp\pip-build-env-19uehuvx\overlay\Lib\site-packages\setuptools\dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+  !!
+
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+
+          License :: OSI Approved :: Apache Software License
+
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+
+  !!
+    self._finalize_license_expression()
+  Skip building ext ops due to the absence of torch.
+  running dist_info
+  creating C:\Users\user\AppData\Local\Temp\pip-modern-metadata-t5_xa68t\mmcv.egg-info
+  writing C:\Users\user\AppData\Local\Temp\pip-modern-metadata-t5_xa68t\mmcv.egg-info\PKG-INFO
+  writing dependency_links to C:\Users\user\AppData\Local\Temp\pip-modern-metadata-t5_xa68t\mmcv.egg-info\dependency_links.txt
+  writing requirements to C:\Users\user\AppData\Local\Temp\pip-modern-metadata-t5_xa68t\mmcv.egg-info\requires.txt
+  writing top-level names to C:\Users\user\AppData\Local\Temp\pip-modern-metadata-t5_xa68t\mmcv.egg-info\top_level.txt
+  writing manifest file 'C:\Users\user\AppData\Local\Temp\pip-modern-metadata-t5_xa68t\mmcv.egg-info\SOURCES.txt'
+  reading manifest file 'C:\Users\user\AppData\Local\Temp\pip-modern-metadata-t5_xa68t\mmcv.egg-info\SOURCES.txt'
+  reading manifest template 'MANIFEST.in'
+  adding license file 'LICENSE'
+  adding license file 'LICENSES.md'
+  writing manifest file 'C:\Users\user\AppData\Local\Temp\pip-modern-metadata-t5_xa68t\mmcv.egg-info\SOURCES.txt'
+  creating 'C:\Users\user\AppData\Local\Temp\pip-modern-metadata-t5_xa68t\mmcv-2.2.0.dist-info'
+  C:\Users\user\AppData\Local\Temp\pip-build-env-19uehuvx\overlay\Lib\site-packages\setuptools\_distutils\cmd.py:135: SetuptoolsDeprecationWarning: bdist_wheel.universal is deprecated
+  !!
+
+          ********************************************************************************
+          With Python 2.7 end-of-life, support for building universal wheels
+          (i.e., wheels that support both Python 2 and Python 3)
+          is being obviated.
+          Please discontinue using this option, or if you still need it,
+          file an issue with pypa/setuptools describing your use case.
+
+          This deprecation is overdue, please update your project and remove deprecated
+          calls to avoid build errors in the future.
+          ********************************************************************************
+
+  !!
+    self.finalize_options()
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Collecting addict (from mmcv==2.2.0)
+  Obtaining dependency information for addict from https://files.pythonhosted.org/packages/6a/00/b08f23b7d7e1e14ce01419a467b583edbb93c6cdb8654e54a9cc579cd61f/addict-2.4.0-py3-none-any.whl.metadata
+  Using cached addict-2.4.0-py3-none-any.whl.metadata (1.0 kB)
+Collecting mmengine>=0.3.0 (from mmcv==2.2.0)
+  Obtaining dependency information for mmengine>=0.3.0 from https://files.pythonhosted.org/packages/98/8e/f98332248aad102511bea4ae19c0ddacd2f0a994f3ca4c82b7a369e0af8b/mmengine-0.10.7-py3-none-any.whl.metadata
+  Using cached mmengine-0.10.7-py3-none-any.whl.metadata (20 kB)
+Requirement already satisfied: numpy in c:\users\user\anaconda3\envs\mmcv\lib\site-packages (from mmcv==2.2.0) (2.2.6)
+Collecting packaging (from mmcv==2.2.0)
+  Obtaining dependency information for packaging from https://files.pythonhosted.org/packages/20/12/38679034af332785aac8774540895e234f4d07f7545804097de4b666afd8/packaging-25.0-py3-none-any.whl.metadata
+  Using cached packaging-25.0-py3-none-any.whl.metadata (3.3 kB)
+Requirement already satisfied: Pillow in c:\users\user\anaconda3\envs\mmcv\lib\site-packages (from mmcv==2.2.0) (12.0.0)
+Collecting pyyaml (from mmcv==2.2.0)
+  Obtaining dependency information for pyyaml from https://files.pythonhosted.org/packages/2a/fa/926c003379b19fca39dd4634818b00dec6c62d87faf628d1394e137354d4/pyyaml-6.0.3-cp310-cp310-win_amd64.whl.metadata
+  Using cached pyyaml-6.0.3-cp310-cp310-win_amd64.whl.metadata (2.4 kB)
+Collecting regex (from mmcv==2.2.0)
+  Obtaining dependency information for regex from https://files.pythonhosted.org/packages/34/9d/e9e8493a85f3b1ddc4a5014465f5c2b78c3ea1cbf238dcfde78956378041/regex-2025.11.3-cp310-cp310-win_amd64.whl.metadata
+  Using cached regex-2025.11.3-cp310-cp310-win_amd64.whl.metadata (41 kB)
+Collecting yapf (from mmcv==2.2.0)
+  Obtaining dependency information for yapf from https://files.pythonhosted.org/packages/37/81/6acd6601f61e31cfb8729d3da6d5df966f80f374b78eff83760714487338/yapf-0.43.0-py3-none-any.whl.metadata
+  Using cached yapf-0.43.0-py3-none-any.whl.metadata (46 kB)
+Collecting opencv-python>=3 (from mmcv==2.2.0)
+  Obtaining dependency information for opencv-python>=3 from https://files.pythonhosted.org/packages/fa/80/eb88edc2e2b11cd2dd2e56f1c80b5784d11d6e6b7f04a1145df64df40065/opencv_python-4.12.0.88-cp37-abi3-win_amd64.whl.metadata
+  Using cached opencv_python-4.12.0.88-cp37-abi3-win_amd64.whl.metadata (19 kB)
+Collecting matplotlib (from mmengine>=0.3.0->mmcv==2.2.0)
+  Obtaining dependency information for matplotlib from https://files.pythonhosted.org/packages/e2/e2/fd0bbadf837f81edb0d208ba8f8cb552874c3b16e27cb91a31977d90875d/matplotlib-3.10.8-cp310-cp310-win_amd64.whl.metadata
+  Using cached matplotlib-3.10.8-cp310-cp310-win_amd64.whl.metadata (52 kB)
+Collecting rich (from mmengine>=0.3.0->mmcv==2.2.0)
+  Obtaining dependency information for rich from https://files.pythonhosted.org/packages/25/7a/b0178788f8dc6cafce37a212c99565fa1fe7872c70c6c9c1e1a372d9d88f/rich-14.2.0-py3-none-any.whl.metadata
+  Using cached rich-14.2.0-py3-none-any.whl.metadata (18 kB)
+Collecting termcolor (from mmengine>=0.3.0->mmcv==2.2.0)
+  Obtaining dependency information for termcolor from https://files.pythonhosted.org/packages/33/d1/8bb87d21e9aeb323cc03034f5eaf2c8f69841e40e4853c2627edf8111ed3/termcolor-3.3.0-py3-none-any.whl.metadata
+  Using cached termcolor-3.3.0-py3-none-any.whl.metadata (6.5 kB)
+  Link requires a different Python (3.10.19 not in: '>=3.11'): https://files.pythonhosted.org/packages/58/01/1253e6698a07380cd31a736d248a3f2a50a7c88779a1813da27503cadc2a/contourpy-1.3.3.tar.gz (from https://pypi.org/simple/contourpy/) (requires-python:>=3.11)
+Collecting contourpy>=1.0.1 (from matplotlib->mmengine>=0.3.0->mmcv==2.2.0)
+  Obtaining dependency information for contourpy>=1.0.1 from https://files.pythonhosted.org/packages/54/ec/5162b8582f2c994721018d0c9ece9dc6ff769d298a8ac6b6a652c307e7df/contourpy-1.3.2-cp310-cp310-win_amd64.whl.metadata
+  Using cached contourpy-1.3.2-cp310-cp310-win_amd64.whl.metadata (5.5 kB)
+Collecting cycler>=0.10 (from matplotlib->mmengine>=0.3.0->mmcv==2.2.0)
+  Obtaining dependency information for cycler>=0.10 from https://files.pythonhosted.org/packages/e7/05/c19819d5e3d95294a6f5947fb9b9629efb316b96de511b418c53d245aae6/cycler-0.12.1-py3-none-any.whl.metadata
+  Using cached cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools>=4.22.0 (from matplotlib->mmengine>=0.3.0->mmcv==2.2.0)
+  Obtaining dependency information for fonttools>=4.22.0 from https://files.pythonhosted.org/packages/63/fa/bfdc98abb4dd2bd491033e85e3ba69a2313c850e759a6daa014bc9433b0f/fonttools-4.61.1-cp310-cp310-win_amd64.whl.metadata
+  Using cached fonttools-4.61.1-cp310-cp310-win_amd64.whl.metadata (116 kB)
+Collecting kiwisolver>=1.3.1 (from matplotlib->mmengine>=0.3.0->mmcv==2.2.0)
+  Obtaining dependency information for kiwisolver>=1.3.1 from https://files.pythonhosted.org/packages/a2/55/c2898d84ca440852e560ca9f2a0d28e6e931ac0849b896d77231929900e7/kiwisolver-1.4.9-cp310-cp310-win_amd64.whl.metadata
+  Using cached kiwisolver-1.4.9-cp310-cp310-win_amd64.whl.metadata (6.4 kB)
+Collecting pyparsing>=3 (from matplotlib->mmengine>=0.3.0->mmcv==2.2.0)
+  Obtaining dependency information for pyparsing>=3 from https://files.pythonhosted.org/packages/8b/40/2614036cdd416452f5bf98ec037f38a1afb17f327cb8e6b652d4729e0af8/pyparsing-3.3.1-py3-none-any.whl.metadata
+  Using cached pyparsing-3.3.1-py3-none-any.whl.metadata (5.6 kB)
+Collecting python-dateutil>=2.7 (from matplotlib->mmengine>=0.3.0->mmcv==2.2.0)
+  Obtaining dependency information for python-dateutil>=2.7 from https://files.pythonhosted.org/packages/ec/57/56b9bcc3c9c6a792fcbaf139543cee77261f3651ca9da0c93f5c1221264b/python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata
+  Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+Collecting six>=1.5 (from python-dateutil>=2.7->matplotlib->mmengine>=0.3.0->mmcv==2.2.0)
+  Obtaining dependency information for six>=1.5 from https://files.pythonhosted.org/packages/b7/ce/149a00dd41f10bc29e5921b496af8b574d8413afcd5e30dfa0ed46c2cc5e/six-1.17.0-py2.py3-none-any.whl.metadata
+  Using cached six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Collecting markdown-it-py>=2.2.0 (from rich->mmengine>=0.3.0->mmcv==2.2.0)
+  Obtaining dependency information for markdown-it-py>=2.2.0 from https://files.pythonhosted.org/packages/94/54/e7d793b573f298e1c9013b8c4dade17d481164aa517d1d7148619c2cedbf/markdown_it_py-4.0.0-py3-none-any.whl.metadata
+  Using cached markdown_it_py-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting pygments<3.0.0,>=2.13.0 (from rich->mmengine>=0.3.0->mmcv==2.2.0)
+  Obtaining dependency information for pygments<3.0.0,>=2.13.0 from https://files.pythonhosted.org/packages/c7/21/705964c7812476f378728bdf590ca4b771ec72385c533964653c68e86bdc/pygments-2.19.2-py3-none-any.whl.metadata
+  Using cached pygments-2.19.2-py3-none-any.whl.metadata (2.5 kB)
+Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich->mmengine>=0.3.0->mmcv==2.2.0)
+  Obtaining dependency information for mdurl~=0.1 from https://files.pythonhosted.org/packages/b3/38/89ba8ad64ae25be8de66a6d463314cf1eb366222074cfda9ee839c56a4b4/mdurl-0.1.2-py3-none-any.whl.metadata
+  Using cached mdurl-0.1.2-py3-none-any.whl.metadata (1.6 kB)
+Collecting platformdirs>=3.5.1 (from yapf->mmcv==2.2.0)
+  Obtaining dependency information for platformdirs>=3.5.1 from https://files.pythonhosted.org/packages/cb/28/3bfe2fa5a7b9c46fe7e13c97bda14c895fb10fa2ebf1d0abb90e0cea7ee1/platformdirs-4.5.1-py3-none-any.whl.metadata
+  Using cached platformdirs-4.5.1-py3-none-any.whl.metadata (12 kB)
+Collecting tomli>=2.0.1 (from yapf->mmcv==2.2.0)
+  Obtaining dependency information for tomli>=2.0.1 from https://files.pythonhosted.org/packages/77/b8/0135fadc89e73be292b473cb820b4f5a08197779206b33191e801feeae40/tomli-2.3.0-py3-none-any.whl.metadata
+  Using cached tomli-2.3.0-py3-none-any.whl.metadata (10 kB)
+Using cached mmengine-0.10.7-py3-none-any.whl (452 kB)
+Using cached opencv_python-4.12.0.88-cp37-abi3-win_amd64.whl (39.0 MB)
+Using cached addict-2.4.0-py3-none-any.whl (3.8 kB)
+Using cached matplotlib-3.10.8-cp310-cp310-win_amd64.whl (8.1 MB)
+Using cached contourpy-1.3.2-cp310-cp310-win_amd64.whl (221 kB)
+Using cached cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Using cached fonttools-4.61.1-cp310-cp310-win_amd64.whl (1.6 MB)
+Using cached kiwisolver-1.4.9-cp310-cp310-win_amd64.whl (73 kB)
+Using cached packaging-25.0-py3-none-any.whl (66 kB)
+Using cached pyparsing-3.3.1-py3-none-any.whl (121 kB)
+Using cached python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+Using cached six-1.17.0-py2.py3-none-any.whl (11 kB)
+Using cached pyyaml-6.0.3-cp310-cp310-win_amd64.whl (158 kB)
+Using cached regex-2025.11.3-cp310-cp310-win_amd64.whl (277 kB)
+Using cached rich-14.2.0-py3-none-any.whl (243 kB)
+Using cached pygments-2.19.2-py3-none-any.whl (1.2 MB)
+Using cached markdown_it_py-4.0.0-py3-none-any.whl (87 kB)
+Using cached mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Using cached termcolor-3.3.0-py3-none-any.whl (7.7 kB)
+Using cached yapf-0.43.0-py3-none-any.whl (256 kB)
+Using cached platformdirs-4.5.1-py3-none-any.whl (18 kB)
+Using cached tomli-2.3.0-py3-none-any.whl (14 kB)
+Building wheels for collected packages: mmcv
+  Building editable for mmcv (pyproject.toml): started
+  Running command Building editable for mmcv (pyproject.toml)
+  <string>:5: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  C:\Users\user\AppData\Local\Temp\pip-build-env-19uehuvx\overlay\Lib\site-packages\setuptools\dist.py:759: SetuptoolsDeprecationWarning: License classifiers are deprecated.
+  !!
+
+          ********************************************************************************
+          Please consider removing the following classifiers in favor of a SPDX license expression:
+
+          License :: OSI Approved :: Apache Software License
+
+          See https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#license for details.
+          ********************************************************************************
+
+  !!
+    self._finalize_license_expression()
+  Skip building ext ops due to the absence of torch.
+  running editable_wheel
+  creating C:\Users\user\AppData\Local\Temp\pip-ephem-wheel-cache-9v3glxv1\wheels\e4\0f\42\6ceebff1b4ce90e24ceb8020f8b9c286df5df16fd51194bc2b\tmpa_sjpbur\.tmp-z7mgvx34\mmcv.egg-info
+  writing C:\Users\user\AppData\Local\Temp\pip-ephem-wheel-cache-9v3glxv1\wheels\e4\0f\42\6ceebff1b4ce90e24ceb8020f8b9c286df5df16fd51194bc2b\tmpa_sjpbur\.tmp-z7mgvx34\mmcv.egg-info\PKG-INFO
+  writing dependency_links to C:\Users\user\AppData\Local\Temp\pip-ephem-wheel-cache-9v3glxv1\wheels\e4\0f\42\6ceebff1b4ce90e24ceb8020f8b9c286df5df16fd51194bc2b\tmpa_sjpbur\.tmp-z7mgvx34\mmcv.egg-info\dependency_links.txt
+  writing requirements to C:\Users\user\AppData\Local\Temp\pip-ephem-wheel-cache-9v3glxv1\wheels\e4\0f\42\6ceebff1b4ce90e24ceb8020f8b9c286df5df16fd51194bc2b\tmpa_sjpbur\.tmp-z7mgvx34\mmcv.egg-info\requires.txt
+  writing top-level names to C:\Users\user\AppData\Local\Temp\pip-ephem-wheel-cache-9v3glxv1\wheels\e4\0f\42\6ceebff1b4ce90e24ceb8020f8b9c286df5df16fd51194bc2b\tmpa_sjpbur\.tmp-z7mgvx34\mmcv.egg-info\top_level.txt
+  writing manifest file 'C:\Users\user\AppData\Local\Temp\pip-ephem-wheel-cache-9v3glxv1\wheels\e4\0f\42\6ceebff1b4ce90e24ceb8020f8b9c286df5df16fd51194bc2b\tmpa_sjpbur\.tmp-z7mgvx34\mmcv.egg-info\SOURCES.txt'
+  reading manifest file 'C:\Users\user\AppData\Local\Temp\pip-ephem-wheel-cache-9v3glxv1\wheels\e4\0f\42\6ceebff1b4ce90e24ceb8020f8b9c286df5df16fd51194bc2b\tmpa_sjpbur\.tmp-z7mgvx34\mmcv.egg-info\SOURCES.txt'
+  reading manifest template 'MANIFEST.in'
+  adding license file 'LICENSE'
+  adding license file 'LICENSES.md'
+  writing manifest file 'C:\Users\user\AppData\Local\Temp\pip-ephem-wheel-cache-9v3glxv1\wheels\e4\0f\42\6ceebff1b4ce90e24ceb8020f8b9c286df5df16fd51194bc2b\tmpa_sjpbur\.tmp-z7mgvx34\mmcv.egg-info\SOURCES.txt'
+  creating 'C:\Users\user\AppData\Local\Temp\pip-ephem-wheel-cache-9v3glxv1\wheels\e4\0f\42\6ceebff1b4ce90e24ceb8020f8b9c286df5df16fd51194bc2b\tmpa_sjpbur\.tmp-z7mgvx34\mmcv-2.2.0.dist-info'
+  C:\Users\user\AppData\Local\Temp\pip-build-env-19uehuvx\overlay\Lib\site-packages\setuptools\_distutils\cmd.py:135: SetuptoolsDeprecationWarning: bdist_wheel.universal is deprecated
+  !!
+
+          ********************************************************************************
+          With Python 2.7 end-of-life, support for building universal wheels
+          (i.e., wheels that support both Python 2 and Python 3)
+          is being obviated.
+          Please discontinue using this option, or if you still need it,
+          file an issue with pypa/setuptools describing your use case.
+
+          This deprecation is overdue, please update your project and remove deprecated
+          calls to avoid build errors in the future.
+          ********************************************************************************
+
+  !!
+    self.finalize_options()
+  creating C:\Users\user\AppData\Local\Temp\pip-ephem-wheel-cache-9v3glxv1\wheels\e4\0f\42\6ceebff1b4ce90e24ceb8020f8b9c286df5df16fd51194bc2b\tmpa_sjpbur\.tmp-z7mgvx34\mmcv-2.2.0.dist-info\WHEEL
+  running build_py
+  running egg_info
+  creating C:\Users\user\AppData\Local\Temp\tmpvjt0lfqd.build-temp\mmcv.egg-info
+  writing C:\Users\user\AppData\Local\Temp\tmpvjt0lfqd.build-temp\mmcv.egg-info\PKG-INFO
+  writing dependency_links to C:\Users\user\AppData\Local\Temp\tmpvjt0lfqd.build-temp\mmcv.egg-info\dependency_links.txt
+  writing requirements to C:\Users\user\AppData\Local\Temp\tmpvjt0lfqd.build-temp\mmcv.egg-info\requires.txt
+  writing top-level names to C:\Users\user\AppData\Local\Temp\tmpvjt0lfqd.build-temp\mmcv.egg-info\top_level.txt
+  writing manifest file 'C:\Users\user\AppData\Local\Temp\tmpvjt0lfqd.build-temp\mmcv.egg-info\SOURCES.txt'
+  reading manifest file 'C:\Users\user\AppData\Local\Temp\tmpvjt0lfqd.build-temp\mmcv.egg-info\SOURCES.txt'
+  reading manifest template 'MANIFEST.in'
+  adding license file 'LICENSE'
+  adding license file 'LICENSES.md'
+  writing manifest file 'C:\Users\user\AppData\Local\Temp\tmpvjt0lfqd.build-temp\mmcv.egg-info\SOURCES.txt'
+  C:\Users\user\AppData\Local\Temp\pip-build-env-19uehuvx\overlay\Lib\site-packages\setuptools\command\build_py.py:212: _Warning: Package 'mmcv.ops.csrc.common' is absent from the `packages` configuration.
+  !!
+
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'mmcv.ops.csrc.common' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'mmcv.ops.csrc.common' is explicitly added
+          to the `packages` configuration field.
+
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+
+          You can read more about "package discovery" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+          If you don't want 'mmcv.ops.csrc.common' to be distributed and are
+          already explicitly excluding 'mmcv.ops.csrc.common' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+
+          You can read more about "package data files" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+
+  !!
+    check.warn(importable)
+  C:\Users\user\AppData\Local\Temp\pip-build-env-19uehuvx\overlay\Lib\site-packages\setuptools\command\build_py.py:212: _Warning: Package 'mmcv.ops.csrc.common.cuda' is absent from the `packages` configuration.
+  !!
+
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'mmcv.ops.csrc.common.cuda' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'mmcv.ops.csrc.common.cuda' is explicitly added
+          to the `packages` configuration field.
+
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+
+          You can read more about "package discovery" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+          If you don't want 'mmcv.ops.csrc.common.cuda' to be distributed and are
+          already explicitly excluding 'mmcv.ops.csrc.common.cuda' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+
+          You can read more about "package data files" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+
+  !!
+    check.warn(importable)
+  C:\Users\user\AppData\Local\Temp\pip-build-env-19uehuvx\overlay\Lib\site-packages\setuptools\command\build_py.py:212: _Warning: Package 'mmcv.ops.csrc.common.cuda.spconv' is absent from the `packages` configuration.
+  !!
+
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'mmcv.ops.csrc.common.cuda.spconv' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'mmcv.ops.csrc.common.cuda.spconv' is explicitly added
+          to the `packages` configuration field.
+
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+
+          You can read more about "package discovery" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+          If you don't want 'mmcv.ops.csrc.common.cuda.spconv' to be distributed and are
+          already explicitly excluding 'mmcv.ops.csrc.common.cuda.spconv' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+
+          You can read more about "package data files" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+
+  !!
+    check.warn(importable)
+  C:\Users\user\AppData\Local\Temp\pip-build-env-19uehuvx\overlay\Lib\site-packages\setuptools\command\build_py.py:212: _Warning: Package 'mmcv.ops.csrc.common.mlu' is absent from the `packages` configuration.
+  !!
+
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'mmcv.ops.csrc.common.mlu' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'mmcv.ops.csrc.common.mlu' is explicitly added
+          to the `packages` configuration field.
+
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+
+          You can read more about "package discovery" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+          If you don't want 'mmcv.ops.csrc.common.mlu' to be distributed and are
+          already explicitly excluding 'mmcv.ops.csrc.common.mlu' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+
+          You can read more about "package data files" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+
+  !!
+    check.warn(importable)
+  C:\Users\user\AppData\Local\Temp\pip-build-env-19uehuvx\overlay\Lib\site-packages\setuptools\command\build_py.py:212: _Warning: Package 'mmcv.ops.csrc.common.mps' is absent from the `packages` configuration.
+  !!
+
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'mmcv.ops.csrc.common.mps' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'mmcv.ops.csrc.common.mps' is explicitly added
+          to the `packages` configuration field.
+
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+
+          You can read more about "package discovery" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+          If you don't want 'mmcv.ops.csrc.common.mps' to be distributed and are
+          already explicitly excluding 'mmcv.ops.csrc.common.mps' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+
+          You can read more about "package data files" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+
+  !!
+    check.warn(importable)
+  C:\Users\user\AppData\Local\Temp\pip-build-env-19uehuvx\overlay\Lib\site-packages\setuptools\command\build_py.py:212: _Warning: Package 'mmcv.ops.csrc.common.musa' is absent from the `packages` configuration.
+  !!
+
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'mmcv.ops.csrc.common.musa' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'mmcv.ops.csrc.common.musa' is explicitly added
+          to the `packages` configuration field.
+
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+
+          You can read more about "package discovery" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+          If you don't want 'mmcv.ops.csrc.common.musa' to be distributed and are
+          already explicitly excluding 'mmcv.ops.csrc.common.musa' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+
+          You can read more about "package data files" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+
+  !!
+    check.warn(importable)
+  C:\Users\user\AppData\Local\Temp\pip-build-env-19uehuvx\overlay\Lib\site-packages\setuptools\command\build_py.py:212: _Warning: Package 'mmcv.ops.csrc.common.utils.spconv' is absent from the `packages` configuration.
+  !!
+
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'mmcv.ops.csrc.common.utils.spconv' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'mmcv.ops.csrc.common.utils.spconv' is explicitly added
+          to the `packages` configuration field.
+
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+
+          You can read more about "package discovery" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+          If you don't want 'mmcv.ops.csrc.common.utils.spconv' to be distributed and are
+          already explicitly excluding 'mmcv.ops.csrc.common.utils.spconv' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+
+          You can read more about "package data files" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+
+  !!
+    check.warn(importable)
+  C:\Users\user\AppData\Local\Temp\pip-build-env-19uehuvx\overlay\Lib\site-packages\setuptools\command\build_py.py:212: _Warning: Package 'mmcv.ops.csrc.common.utils.spconv.spconv' is absent from the `packages` configuration.
+  !!
+
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'mmcv.ops.csrc.common.utils.spconv.spconv' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'mmcv.ops.csrc.common.utils.spconv.spconv' is explicitly added
+          to the `packages` configuration field.
+
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+
+          You can read more about "package discovery" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+          If you don't want 'mmcv.ops.csrc.common.utils.spconv.spconv' to be distributed and are
+          already explicitly excluding 'mmcv.ops.csrc.common.utils.spconv.spconv' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+
+          You can read more about "package data files" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+
+  !!
+    check.warn(importable)
+  C:\Users\user\AppData\Local\Temp\pip-build-env-19uehuvx\overlay\Lib\site-packages\setuptools\command\build_py.py:212: _Warning: Package 'mmcv.ops.csrc.common.utils.spconv.tensorview' is absent from the `packages` configuration.
+  !!
+
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'mmcv.ops.csrc.common.utils.spconv.tensorview' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'mmcv.ops.csrc.common.utils.spconv.tensorview' is explicitly added
+          to the `packages` configuration field.
+
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+
+          You can read more about "package discovery" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+          If you don't want 'mmcv.ops.csrc.common.utils.spconv.tensorview' to be distributed and are
+          already explicitly excluding 'mmcv.ops.csrc.common.utils.spconv.tensorview' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+
+          You can read more about "package data files" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+
+  !!
+    check.warn(importable)
+  C:\Users\user\AppData\Local\Temp\pip-build-env-19uehuvx\overlay\Lib\site-packages\setuptools\command\build_py.py:212: _Warning: Package 'mmcv.ops.csrc.parrots' is absent from the `packages` configuration.
+  !!
+
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'mmcv.ops.csrc.parrots' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'mmcv.ops.csrc.parrots' is explicitly added
+          to the `packages` configuration field.
+
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+
+          You can read more about "package discovery" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+          If you don't want 'mmcv.ops.csrc.parrots' to be distributed and are
+          already explicitly excluding 'mmcv.ops.csrc.parrots' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+
+          You can read more about "package data files" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+
+  !!
+    check.warn(importable)
+  C:\Users\user\AppData\Local\Temp\pip-build-env-19uehuvx\overlay\Lib\site-packages\setuptools\command\build_py.py:212: _Warning: Package 'mmcv.ops.csrc.pytorch' is absent from the `packages` configuration.
+  !!
+
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'mmcv.ops.csrc.pytorch' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'mmcv.ops.csrc.pytorch' is explicitly added
+          to the `packages` configuration field.
+
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+
+          You can read more about "package discovery" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+          If you don't want 'mmcv.ops.csrc.pytorch' to be distributed and are
+          already explicitly excluding 'mmcv.ops.csrc.pytorch' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+
+          You can read more about "package data files" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+
+  !!
+    check.warn(importable)
+  C:\Users\user\AppData\Local\Temp\pip-build-env-19uehuvx\overlay\Lib\site-packages\setuptools\command\build_py.py:212: _Warning: Package 'mmcv.ops.csrc.pytorch.cpu' is absent from the `packages` configuration.
+  !!
+
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'mmcv.ops.csrc.pytorch.cpu' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'mmcv.ops.csrc.pytorch.cpu' is explicitly added
+          to the `packages` configuration field.
+
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+
+          You can read more about "package discovery" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+          If you don't want 'mmcv.ops.csrc.pytorch.cpu' to be distributed and are
+          already explicitly excluding 'mmcv.ops.csrc.pytorch.cpu' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+
+          You can read more about "package data files" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+
+  !!
+    check.warn(importable)
+  C:\Users\user\AppData\Local\Temp\pip-build-env-19uehuvx\overlay\Lib\site-packages\setuptools\command\build_py.py:212: _Warning: Package 'mmcv.ops.csrc.pytorch.cuda' is absent from the `packages` configuration.
+  !!
+
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'mmcv.ops.csrc.pytorch.cuda' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'mmcv.ops.csrc.pytorch.cuda' is explicitly added
+          to the `packages` configuration field.
+
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+
+          You can read more about "package discovery" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+          If you don't want 'mmcv.ops.csrc.pytorch.cuda' to be distributed and are
+          already explicitly excluding 'mmcv.ops.csrc.pytorch.cuda' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+
+          You can read more about "package data files" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+
+  !!
+    check.warn(importable)
+  C:\Users\user\AppData\Local\Temp\pip-build-env-19uehuvx\overlay\Lib\site-packages\setuptools\command\build_py.py:212: _Warning: Package 'mmcv.ops.csrc.pytorch.mlu' is absent from the `packages` configuration.
+  !!
+
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'mmcv.ops.csrc.pytorch.mlu' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'mmcv.ops.csrc.pytorch.mlu' is explicitly added
+          to the `packages` configuration field.
+
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+
+          You can read more about "package discovery" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+          If you don't want 'mmcv.ops.csrc.pytorch.mlu' to be distributed and are
+          already explicitly excluding 'mmcv.ops.csrc.pytorch.mlu' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+
+          You can read more about "package data files" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+
+  !!
+    check.warn(importable)
+  C:\Users\user\AppData\Local\Temp\pip-build-env-19uehuvx\overlay\Lib\site-packages\setuptools\command\build_py.py:212: _Warning: Package 'mmcv.ops.csrc.pytorch.mps' is absent from the `packages` configuration.
+  !!
+
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'mmcv.ops.csrc.pytorch.mps' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'mmcv.ops.csrc.pytorch.mps' is explicitly added
+          to the `packages` configuration field.
+
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+
+          You can read more about "package discovery" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+          If you don't want 'mmcv.ops.csrc.pytorch.mps' to be distributed and are
+          already explicitly excluding 'mmcv.ops.csrc.pytorch.mps' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+
+          You can read more about "package data files" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+
+  !!
+    check.warn(importable)
+  C:\Users\user\AppData\Local\Temp\pip-build-env-19uehuvx\overlay\Lib\site-packages\setuptools\command\build_py.py:212: _Warning: Package 'mmcv.ops.csrc.pytorch.musa' is absent from the `packages` configuration.
+  !!
+
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'mmcv.ops.csrc.pytorch.musa' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'mmcv.ops.csrc.pytorch.musa' is explicitly added
+          to the `packages` configuration field.
+
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+
+          You can read more about "package discovery" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+          If you don't want 'mmcv.ops.csrc.pytorch.musa' to be distributed and are
+          already explicitly excluding 'mmcv.ops.csrc.pytorch.musa' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+
+          You can read more about "package data files" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+
+  !!
+    check.warn(importable)
+  C:\Users\user\AppData\Local\Temp\pip-build-env-19uehuvx\overlay\Lib\site-packages\setuptools\command\build_py.py:212: _Warning: Package 'mmcv.ops.csrc.pytorch.npu' is absent from the `packages` configuration.
+  !!
+
+          ********************************************************************************
+          ############################
+          # Package would be ignored #
+          ############################
+          Python recognizes 'mmcv.ops.csrc.pytorch.npu' as an importable package[^1],
+          but it is absent from setuptools' `packages` configuration.
+
+          This leads to an ambiguous overall configuration. If you want to distribute this
+          package, please make sure that 'mmcv.ops.csrc.pytorch.npu' is explicitly added
+          to the `packages` configuration field.
+
+          Alternatively, you can also rely on setuptools' discovery methods
+          (for example by using `find_namespace_packages(...)`/`find_namespace:`
+          instead of `find_packages(...)`/`find:`).
+
+          You can read more about "package discovery" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/package_discovery.html
+
+          If you don't want 'mmcv.ops.csrc.pytorch.npu' to be distributed and are
+          already explicitly excluding 'mmcv.ops.csrc.pytorch.npu' via
+          `find_namespace_packages(...)/find_namespace` or `find_packages(...)/find`,
+          you can try to use `exclude_package_data`, or `include-package-data=False` in
+          combination with a more fine grained `package-data` configuration.
+
+          You can read more about "package data files" on setuptools documentation page:
+
+          - https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+
+
+          [^1]: For Python, any directory (with suitable naming) can be imported,
+                even if it does not contain any `.py` files.
+                On the other hand, currently there is no concept of package data
+                directory, all directories are treated like packages.
+          ********************************************************************************
+
+  !!
+    check.warn(importable)
+  Editable install will be performed using a meta path finder.
+
+  Options like `package-data`, `include/exclude-package-data` or
+  `packages.find.exclude/include` may have no effect.
+
+  adding '__editable___mmcv_2_2_0_finder.py'
+  adding '__editable__.mmcv-2.2.0.pth'
+  creating 'C:\Users\user\AppData\Local\Temp\pip-ephem-wheel-cache-9v3glxv1\wheels\e4\0f\42\6ceebff1b4ce90e24ceb8020f8b9c286df5df16fd51194bc2b\tmpa_sjpbur\.tmp-z7mgvx34\mmcv-2.2.0-0.editable-py2.py3-none-any.whl' and adding 'C:\Users\user\AppData\Local\Temp\tmp2vfdpi1rmmcv-2.2.0-0.editable-py2.py3-none-any.whl' to it
+  adding 'mmcv-2.2.0.dist-info/licenses/LICENSE'
+  adding 'mmcv-2.2.0.dist-info/licenses/LICENSES.md'
+  adding 'mmcv-2.2.0.dist-info/METADATA'
+  adding 'mmcv-2.2.0.dist-info/WHEEL'
+  adding 'mmcv-2.2.0.dist-info/top_level.txt'
+  adding 'mmcv-2.2.0.dist-info/RECORD'
+  C:\Users\user\AppData\Local\Temp\pip-build-env-19uehuvx\overlay\Lib\site-packages\setuptools\command\editable_wheel.py:351: InformationOnly: Editable installation.
+  !!
+
+          ********************************************************************************
+          Please be careful with folders in your working directory with the same
+          name as your package as they may take precedence during imports.
+          ********************************************************************************
+
+  !!
+    with strategy, WheelFile(wheel_path, "w") as wheel_obj:
+  Building editable for mmcv (pyproject.toml): finished with status 'done'
+  Created wheel for mmcv: filename=mmcv-2.2.0-0.editable-py2.py3-none-any.whl size=8038 sha256=5658be0a38f443bcf41f14aacb675a20823655fb868b7c5b3b86777723f7e71d
+  Stored in directory: C:\Users\user\AppData\Local\Temp\pip-ephem-wheel-cache-9v3glxv1\wheels\e4\0f\42\6ceebff1b4ce90e24ceb8020f8b9c286df5df16fd51194bc2b
+Successfully built mmcv
+Installing collected packages: addict, tomli, termcolor, six, regex, pyyaml, pyparsing, pygments, platformdirs, packaging, opencv-python, mdurl, kiwisolver, fonttools, cycler, contourpy, yapf, python-dateutil, markdown-it-py, rich, matplotlib, mmengine, mmcv
+
+Successfully installed addict-2.4.0 contourpy-1.3.2 cycler-0.12.1 fonttools-4.61.1 kiwisolver-1.4.9 markdown-it-py-4.0.0 matplotlib-3.10.8 mdurl-0.1.2 mmcv-2.2.0 mmengine-0.10.7 opencv-python-4.12.0.88 packaging-25.0 platformdirs-4.5.1 pygments-2.19.2 pyparsing-3.3.1 python-dateutil-2.9.0.post0 pyyaml-6.0.3 regex-2025.11.3 rich-14.2.0 six-1.17.0 termcolor-3.3.0 tomli-2.3.0 yapf-0.43.0

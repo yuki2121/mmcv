@@ -25,7 +25,11 @@ from .deprecated_wrappers import ConvTranspose2d_deprecated as ConvTranspose2d
 from .deprecated_wrappers import Linear_deprecated as Linear
 from .deprecated_wrappers import MaxPool2d_deprecated as MaxPool2d
 from .diff_iou_rotated import diff_iou_rotated_2d, diff_iou_rotated_3d
-from .filtered_lrelu import filtered_lrelu
+try:
+    from .filtered_lrelu import filtered_lrelu
+except Exception:
+    filtered_lrelu = None
+
 from .focal_loss import (SigmoidFocalLoss, SoftmaxFocalLoss,
                          sigmoid_focal_loss, softmax_focal_loss)
 from .furthest_point_sample import (furthest_point_sample,
@@ -62,17 +66,34 @@ from .roipoint_pool3d import RoIPointPool3d
 from .rotated_feature_align import rotated_feature_align
 from .saconv import SAConv2d
 from .scatter_points import DynamicScatter, dynamic_scatter
-from .sparse_conv import (SparseConv2d, SparseConv3d, SparseConvTranspose2d,
-                          SparseConvTranspose3d, SparseInverseConv2d,
-                          SparseInverseConv3d, SubMConv2d, SubMConv3d)
-from .sparse_modules import SparseModule, SparseSequential
-from .sparse_pool import SparseMaxPool2d, SparseMaxPool3d
-from .sparse_structure import SparseConvTensor, scatter_nd
+try:
+    from .sparse_conv import (SparseConv2d, SparseConv3d, SparseConvTranspose2d,
+                              SparseConvTranspose3d, SparseInverseConv2d,
+                              SparseInverseConv3d, SubMConv2d, SubMConv3d)
+except Exception:
+    SparseConv2d = SparseConv3d = SparseConvTranspose2d = None
+    SparseConvTranspose3d = SparseInverseConv2d = SparseInverseConv3d = None
+    SubMConv2d = SubMConv3d = None
+try:
+    from .sparse_modules import SparseModule, SparseSequential
+except Exception:
+    SparseModule = SparseSequential = None
+try:
+    from .sparse_pool import SparseMaxPool2d, SparseMaxPool3d
+except Exception:
+    SparseMaxPool2d = SparseMaxPool3d = None
+try:
+    from .sparse_structure import SparseConvTensor, scatter_nd
+except Exception:
+    SparseConvTensor = scatter_nd = None
 from .sync_bn import SyncBatchNorm
 from .three_interpolate import three_interpolate
 from .three_nn import three_nn
 from .tin_shift import TINShift, tin_shift
-from .upfirdn2d import filter2d, upfirdn2d, upsample2d
+try:
+    from .upfirdn2d import filter2d, upfirdn2d, upsample2d
+except Exception:
+    filter2d = upfirdn2d = upsample2d = None
 from .voxelize import Voxelization, voxelization
 
 __all__ = [

@@ -471,10 +471,12 @@ void bezier_align_backward(Tensor grad_output, Tensor rois, Tensor grad_input,
                            bool aligned);
 
 PYBIND11_MODULE(TORCH_EXTENSION_NAME, m) {
+#if 0
   m.def("upfirdn2d", &upfirdn2d, "upfirdn2d (CUDA)", py::arg("input"),
         py::arg("filter"), py::arg("upx"), py::arg("upy"), py::arg("downx"),
         py::arg("downy"), py::arg("padx0"), py::arg("padx1"), py::arg("pady0"),
         py::arg("pady1"), py::arg("flip"), py::arg("gain"));
+#endif
   m.def("fused_bias_leakyrelu", &fused_bias_leakyrelu,
         "fused_bias_leakyrelu (CUDA)", py::arg("input"), py::arg("bias"),
         py::arg("empty"), py::arg("act"), py::arg("grad"), py::arg("alpha"),
@@ -705,6 +707,7 @@ PYBIND11_MODULE(TORCH_EXTENSION_NAME, m) {
         "sync_bn backward_data", py::arg("grad_output"), py::arg("weight"),
         py::arg("grad_weight"), py::arg("grad_bias"), py::arg("norm"),
         py::arg("std"), py::arg("grad_input"));
+# if 0
   m.def("get_indice_pairs_2d_forward", &get_indice_pairs_forward<2>,
         "get_indice_pairs_2d_forward", py::arg("indices"), py::arg("batchSize"),
         py::arg("outSpatialShape"), py::arg("spatialShape"),
@@ -753,6 +756,7 @@ PYBIND11_MODULE(TORCH_EXTENSION_NAME, m) {
   m.def("indice_maxpool_backward", &indice_maxpool_backward,
         "indice_maxpool_backward", py::arg("features"), py::arg("outFeatures"),
         py::arg("outGrad"), py::arg("indicePairs"), py::arg("indiceNum"));
+#endif
   m.def("psamask_forward", &psamask_forward, "PSAMASK forward (CPU/CUDA)",
         py::arg("input"), py::arg("output"), py::arg("psa_type"),
         py::arg("num_"), py::arg("h_feature"), py::arg("w_feature"),
@@ -920,6 +924,7 @@ PYBIND11_MODULE(TORCH_EXTENSION_NAME, m) {
         py::arg("bias"), py::arg("xref"), py::arg("yref"), py::arg("dy"),
         py::arg("grad"), py::arg("dim"), py::arg("act"), py::arg("alpha"),
         py::arg("gain"), py::arg("clamp"));
+#if 0
   m.def("filtered_lrelu", &filtered_lrelu, "filtered_lrelu (CUDA)",
         py::arg("x"), py::arg("fu"), py::arg("fd"), py::arg("b"), py::arg("si"),
         py::arg("up"), py::arg("down"), py::arg("px0"), py::arg("px1"),
@@ -930,6 +935,7 @@ PYBIND11_MODULE(TORCH_EXTENSION_NAME, m) {
         "filtered_lrelu_act_ (CUDA)", py::arg("x"), py::arg("si"),
         py::arg("sx"), py::arg("sy"), py::arg("gain"), py::arg("slope"),
         py::arg("clamp"), py::arg("writeSigns"));
+#endif
   m.def("box_iou_quadri", &box_iou_quadri, "IoU for quadrilateral boxes",
         py::arg("boxes1"), py::arg("boxes2"), py::arg("ious"),
         py::arg("mode_flag"), py::arg("aligned"));

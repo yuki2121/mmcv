@@ -269,6 +269,23 @@ def get_extensions():
                 glob.glob('./mmcv/ops/csrc/pytorch/cpu/*.cpp') + \
                 glob.glob('./mmcv/ops/csrc/pytorch/cuda/*.cu') + \
                 glob.glob('./mmcv/ops/csrc/pytorch/cuda/*.cpp')
+            exclude_exact = {
+                'cudabind.cpp',
+                'spconv_ops.cpp',
+            }
+            exclude_keywords = [
+                'spconv', 'indice', 'sparse', 'filtered_lrelu', 'upfirdn2d',
+            ]
+
+            def _keep(path: str) -> bool:
+                p = path.replace('\\', '/')
+                fname = os.path.basename(p).lower()
+                if fname in exclude_exact:
+                    return False
+                pl = p.lower()
+                return not any(k in pl for k in exclude_keywords)
+
+            op_files = [p for p in op_files if _keep(p)]
             extension = CUDAExtension
             include_dirs.append(os.path.abspath('./mmcv/ops/csrc/pytorch'))
             include_dirs.append(os.path.abspath('./mmcv/ops/csrc/common'))
